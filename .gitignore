@@ -1,0 +1,16 @@
+*.res
+*.swd
+*.ph
+*.lbol
+*.flx
+*.dep
+*.prf
+*.crv
+*.bm
+*.balance
+*.av
+*.exe
+*.o
+*.mod
+.DS_Store
+.ipynb_checkpoints/
